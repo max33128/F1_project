@@ -1,42 +1,42 @@
 # 🏎️ F1 Frontend
 
-Клиентская часть (Frontend) проекта **F1 Fullstack**. Представляет собой веб-интерфейс для взаимодействия с API бэкенда, просмотра статистики пилотов и команд Формулы-1.
+The client-side web application for the F1 Fullstack project. It provides an interactive user interface to communicate with the backend API, allowing users to browse and analyze Formula 1 driver and team statistics.
 
-## 🛠️ Технологии
-- **React** — библиотека для построения пользовательских интерфейсов.
-- **Vite** — быстрый сборщик и dev-сервер.
+## 🛠️ Tech Stack
+- **React** — A JavaScript library for building user interfaces.
+- **Vite** — A fast build tool and development server.
 - **JavaScript (ES6+) / JSX**
-- **CSS** (стилизация компонентов)
+- **CSS** — For component styling.
 
-## ⚙️ Требования
-Для запуска проекта на вашем компьютере должен быть установлен **Node.js** (рекомендуется версия 18 или выше) и пакетный менеджер **npm**.
+## ⚙️ Requirements
+To run this project locally, ensure you have **Node.js** (version 18 or higher is recommended) and the **npm** package manager installed on your system.
 
-## 🚀 Как запустить локально
+## 🚀 Getting Started (Local Setup)
 
-1. Перейдите в папку с фронтендом (если вы находитесь в корне проекта):
+1. Navigate to the frontend directory (if you are at the project root):
    ```bash
    cd f1_frontend
 
-2. Установите все необходимые зависимости:
-    npm install через bash
+2. Install the required dependencies:
+   npm install
 
-3. Запустите сервер для разработки:
-    npm run dev также через bash 
-4. После запуска в терминале появится локальный адрес (обычно http://localhost:5173). Откройте его в браузере.    
+3. Start the development server:
+   npm run dev
 
-🔗 Связь с Backend
-Для полноценной работы приложения (загрузки данных о гонщиках и командах) серверная часть должна быть запущена.
-Убедитесь, что ваш Python-бэкенд работает локально (обычно на порту http://localhost:8000 или http://127.0.0.1:8000).
+Once the server starts, the terminal will provide a local URL (typically http://localhost:5173). Open this address in your web browser.
 
-📂 Структура проекта
-/src — исходный код приложения.
+🔗 Backend Integration
+For the application to function fully (e.g., fetching driver and team data), the backend server must be running. Ensure your Python backend is active locally (typically on http://localhost:8000 or http://127.0.0.1:8000).
 
-/components — переиспользуемые UI-компоненты (карточки, таблицы, кнопки).
+📂 Project Structure
+/src — Core application source code.
 
-/assets — картинки, иконки и шрифты.
+/components — Reusable UI components (cards, tables, buttons).
 
-/public — статические файлы, доступные напрямую.
+/assets — Images, icons, and fonts.
 
-index.html — главная точка входа (HTML-шаблон).
+/public — Static assets served directly.
 
-vite.config.js — конфигурация сборщика Vite.
+index.html — Main entry point (HTML template).
+
+vite.config.js — Vite build configuration.
