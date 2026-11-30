@@ -31,3 +31,23 @@ The repository is divided into two core directories:
 
 To run this project locally, ensure you have **Python** and **Node.js** installed on your system. The application requires both the backend and frontend servers to be running simultaneously.
 
+
+
+## 📸 Project Showcase & Key Features
+
+Here is a visual overview of the F1 Fullstack application's user interface and core functionalities.
+
+### 1. Driver Standings
+<img width="596" height="287" alt="image" src="https://github.com/user-attachments/assets/0e054c0a-0188-4585-afd1-53e57c4511ea" />
+
+*   **Description:** A dynamic table displaying the current Formula 1 drivers' championship standings. The UI features a sleek, dark-themed design with team-specific color accents, providing an intuitive and visually appealing way to track driver performance (Points and Wins).
+
+### 2. Session Telemetry Viewer
+<img width="595" height="221" alt="image" src="https://github.com/user-attachments/assets/aedc9643-7145-4da9-9283-8ba9476b250b" />
+
+*   **Description:** An interactive telemetry analysis tool. Users can select a specific driver from the dropdown menu to visualize their lap data. The frontend renders a detailed line chart tracking speed, gear shifts, and RPM throughout the session, demonstrating advanced data visualization capabilities using React.
+
+### 3. AI Lap Time Predictor (Machine Learning)
+<img width="591" height="238" alt="image" src="https://github.com/user-attachments/assets/1910514d-2d39-41de-a93e-bc5d3629d76d" />
+
+*   **Description:** The core feature of the project. This interface allows users to input specific race parameters (Track, Driver, Track Temperature, Tire Age, etc.). The React frontend sends a `POST` request to the Python backend, where a **Random Forest Regressor** processes the data. The model returns a highly accurate predicted lap time (e.g., `1:55.430`) alongside evaluation metrics such as **MAE (Mean Absolute Error)**, **RMSE**, and **R² score** to prove the model's reliability.
