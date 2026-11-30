@@ -1,16 +1,42 @@
-# React + Vite
+# 🏎️ F1 Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Клиентская часть (Frontend) проекта **F1 Fullstack**. Представляет собой веб-интерфейс для взаимодействия с API бэкенда, просмотра статистики пилотов и команд Формулы-1.
 
-Currently, two official plugins are available:
+## 🛠️ Технологии
+- **React** — библиотека для построения пользовательских интерфейсов.
+- **Vite** — быстрый сборщик и dev-сервер.
+- **JavaScript (ES6+) / JSX**
+- **CSS** (стилизация компонентов)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ⚙️ Требования
+Для запуска проекта на вашем компьютере должен быть установлен **Node.js** (рекомендуется версия 18 или выше) и пакетный менеджер **npm**.
 
-## React Compiler
+## 🚀 Как запустить локально
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Перейдите в папку с фронтендом (если вы находитесь в корне проекта):
+   ```bash
+   cd f1_frontend
 
-## Expanding the ESLint configuration
+2. Установите все необходимые зависимости:
+    npm install через bash
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Запустите сервер для разработки:
+    npm run dev также через bash 
+4. После запуска в терминале появится локальный адрес (обычно http://localhost:5173). Откройте его в браузере.    
+
+🔗 Связь с Backend
+Для полноценной работы приложения (загрузки данных о гонщиках и командах) серверная часть должна быть запущена.
+Убедитесь, что ваш Python-бэкенд работает локально (обычно на порту http://localhost:8000 или http://127.0.0.1:8000).
+
+📂 Структура проекта
+/src — исходный код приложения.
+
+/components — переиспользуемые UI-компоненты (карточки, таблицы, кнопки).
+
+/assets — картинки, иконки и шрифты.
+
+/public — статические файлы, доступные напрямую.
+
+index.html — главная точка входа (HTML-шаблон).
+
+vite.config.js — конфигурация сборщика Vite.
