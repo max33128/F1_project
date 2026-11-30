@@ -1,0 +1,276 @@
+.standings-page {
+  padding: 80px 60px;
+}
+
+.standings-table {
+  margin-top: 50px;
+}
+
+.table-header,
+.table-row {
+  display: grid;
+
+  grid-template-columns:
+    100px
+    2fr
+    2fr
+    1fr
+    1fr;
+
+  align-items: center;
+
+  padding: 24px 30px;
+
+  border-radius: 18px;
+
+  margin-bottom: 18px;
+}
+
+.table-header {
+  background: rgba(255,255,255,0.06);
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.table-row {
+  background:
+    linear-gradient(
+      to right,
+      rgba(30,30,30,0.95),
+      rgba(12,12,12,0.95)
+    );
+
+  transition: 0.2s;
+}
+
+.table-row:hover {
+  transform: translateX(6px);
+}
+
+.table-row {
+  position: relative;
+}
+
+.table-row::before {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  top: 0;
+
+  width: 6px;
+  height: 100%;
+
+  border-radius: 18px 0 0 18px;
+
+  background: red;
+}
+
+
+
+.driver-cell {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.driver-image {
+  width: 52px;
+  height: 52px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  background: #111;
+
+  border: 2px solid rgba(255,255,255,0.1);
+}
+
+.table-row {
+  position: relative;
+  overflow: hidden;
+}
+
+.table-row::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  width: 6px;
+  height: 100%;
+}
+
+/* Ferrari */
+.team-ferrari::before {
+  background: #dc0000;
+}
+
+/* Mercedes */
+.team-mercedes::before {
+  background: #00d2be;
+}
+
+/* McLaren */
+.team-mclaren::before {
+  background: #ff8700;
+}
+
+/* Red Bull */
+.team-red-bull-racing::before {
+  background: #1e41ff;
+}
+
+/* Alpine */
+.team-alpine::before {
+  background: #ff87bc;
+}
+
+
+
+.constructor-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+
+  gap: 30px;
+
+  margin-top: 50px;
+}
+
+.constructor-card {
+  position: relative;
+
+  padding: 40px;
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      to right,
+      rgba(30,30,30,0.95),
+      rgba(12,12,12,0.95)
+    );
+
+  transition: 0.25s;
+}
+
+.constructor-card:hover {
+  transform: translateY(-6px);
+}
+
+.constructor-position {
+  position: absolute;
+
+  top: 20px;
+  right: 24px;
+
+  font-size: 32px;
+  font-weight: 800;
+
+  opacity: 0.3;
+}
+
+.constructor-card h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.constructor-card p {
+  opacity: 0.7;
+  margin-bottom: 30px;
+}
+
+.constructor-points {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.constructor-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.constructor-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 6px;
+}
+
+/* Mercedes */
+.team-mercedes::before {
+  background: #00d2be;
+}
+
+/* Ferrari */
+.team-ferrari::before {
+  background: #dc0000;
+}
+
+/* McLaren */
+.team-mclaren::before {
+  background: #ff8700;
+}
+
+/* Red Bull */
+.team-red-bull-racing::before {
+  background: #1e41ff;
+}
+
+/* Alpine */
+.team-alpine::before {
+  background: #ff87bc;
+}
+
+/* Williams */
+.team-williams::before {
+  background: #005aff;
+}
+
+/* Aston Martin */
+.team-aston-martin::before {
+  background: #006f62;
+}
+
+/* Racing Bulls */
+.team-racing-bulls::before {
+  background: #2b4562;
+}
+
+/* Audi */
+.team-audi::before {
+  background: #a00;
+}
+
+/* Haas */
+.team-haas-f1-team::before {
+  background: #b6babd;
+}
+
+/* Cadillac */
+.team-cadillac::before {
+  background: #003b7a;
+}
+
+
+.driver-link {
+  color: white;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.driver-link:hover {
+  color: #7b00ff;
+}
